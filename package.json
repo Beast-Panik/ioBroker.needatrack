@@ -1,0 +1,39 @@
+{
+  "name": "iobroker.needatrack",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Position, Status, Ankunft und Orte der eigenen Geräte vom eigenen Tracking-Server",
+  "author": {
+    "name": "Beast-Panik",
+    "email": "55361239+Beast-Panik@users.noreply.github.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "iobroker",
+    "tracking",
+    "gps",
+    "standort",
+    "anwesenheit"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Beast-Panik/ioBroker.needatrack.git"
+  },
+  "engines": {
+    "node": ">= 20"
+  },
+  "dependencies": {
+    "@iobroker/adapter-core": "3.4.3"
+  },
+  "main": "main.js",
+  "files": [
+    "admin/",
+    "lib/",
+    "main.js",
+    "io-package.json",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  }
+}

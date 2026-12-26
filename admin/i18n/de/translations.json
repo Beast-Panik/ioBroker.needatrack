@@ -1,0 +1,10 @@
+{
+    "Erklaerung": "Im Web des Tracking-Servers unter „Teilen“, „Anbindungen“ eine Anbindung anlegen und die Geräte auswählen. Der Server zeigt den Schlüssel dabei einmal an. Orte wie „Zuhause“ entstehen dort unter „Teilen“, „Orte“.",
+    "Adresse des Servers": "Adresse des Servers",
+    "Hilfe_Adresse": "z. B. https://tracking.example.org, ohne https nur im eigenen Netz",
+    "Fehler_Adresse": "Adresse mit https:// und ohne Pfad eintragen",
+    "Schlüssel der Anbindung": "Schlüssel der Anbindung",
+    "Hilfe_Schluessel": "ioBroker speichert ihn verschlüsselt",
+    "Ort für „anwesend“": "Ort für „anwesend“",
+    "Hilfe_Ort": "Name des Orts auf dem Server, der beim Gerät für den Datenpunkt „anwesend“ zählt"
+}

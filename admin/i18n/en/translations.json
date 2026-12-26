@@ -1,0 +1,10 @@
+{
+    "Erklaerung": "In the web interface of the tracking server, open \"Teilen\", \"Anbindungen\", create an integration and select the devices. The server shows the key once. Places such as \"Zuhause\" are created there under \"Teilen\", \"Orte\".",
+    "Adresse des Servers": "Server address",
+    "Hilfe_Adresse": "e.g. https://tracking.example.org, without https only in your own network",
+    "Fehler_Adresse": "Enter an address with https:// and without a path",
+    "Schlüssel der Anbindung": "Integration key",
+    "Hilfe_Schluessel": "ioBroker stores it encrypted",
+    "Ort für „anwesend“": "Place for \"anwesend\" (present)",
+    "Hilfe_Ort": "Name of the place on the server that counts for the device state \"anwesend\""
+}

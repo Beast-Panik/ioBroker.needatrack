@@ -1,0 +1,101 @@
+{
+    "common": {
+        "name": "needatrack",
+        "version": "0.1.0",
+        "news": {
+            "0.1.0": {
+                "en": "First version: position, status, battery, trip, arrival, address and places of your devices, start and stop",
+                "de": "Erste Fassung: Position, Status, Akku, Fahrt, Ankunft, Adresse und Orte der eigenen Geräte, starten und stoppen"
+            }
+        },
+        "titleLang": {
+            "en": "needatrack device tracking",
+            "de": "needatrack Standorte"
+        },
+        "desc": {
+            "en": "Position, status, arrival and places of your devices from your own tracking server",
+            "de": "Position, Status, Ankunft und Orte der eigenen Geräte vom eigenen Tracking-Server"
+        },
+        "authors": [
+            "Beast-Panik <55361239+Beast-Panik@users.noreply.github.com>"
+        ],
+        "keywords": [
+            "tracking",
+            "gps",
+            "standort",
+            "location",
+            "anwesenheit",
+            "presence"
+        ],
+        "licenseInformation": {
+            "type": "free",
+            "license": "MIT"
+        },
+        "platform": "Javascript/Node.js",
+        "icon": "needatrack.svg",
+        "enabled": true,
+        "extIcon": "https://raw.githubusercontent.com/Beast-Panik/ioBroker.needatrack/main/admin/needatrack.svg",
+        "readme": "https://github.com/Beast-Panik/ioBroker.needatrack/blob/main/README.md",
+        "loglevel": "info",
+        "tier": 3,
+        "mode": "daemon",
+        "type": "geoposition",
+        "compact": true,
+        "connectionType": "local",
+        "dataSource": "push",
+        "adminUI": {
+            "config": "json"
+        },
+        "dependencies": [
+            {
+                "js-controller": ">=6.0.11"
+            }
+        ],
+        "globalDependencies": [
+            {
+                "admin": ">=7.4.10"
+            }
+        ]
+    },
+    "native": {
+        "adresse": "",
+        "schluessel": "",
+        "ortAnwesend": "Zuhause"
+    },
+    "encryptedNative": [
+        "schluessel"
+    ],
+    "protectedNative": [
+        "schluessel"
+    ],
+    "objects": [],
+    "instanceObjects": [
+        {
+            "_id": "info",
+            "type": "channel",
+            "common": {
+                "name": {
+                    "en": "Information",
+                    "de": "Information"
+                }
+            },
+            "native": {}
+        },
+        {
+            "_id": "info.connection",
+            "type": "state",
+            "common": {
+                "role": "indicator.connected",
+                "name": {
+                    "en": "Connected to the server",
+                    "de": "Mit dem Server verbunden"
+                },
+                "type": "boolean",
+                "read": true,
+                "write": false,
+                "def": false
+            },
+            "native": {}
+        }
+    ]
+}

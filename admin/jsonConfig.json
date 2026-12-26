@@ -1,0 +1,37 @@
+{
+    "i18n": true,
+    "type": "panel",
+    "items": {
+        "erklaerung": {
+            "type": "staticText",
+            "text": "Erklaerung",
+            "sm": 12
+        },
+        "adresse": {
+            "type": "text",
+            "label": "Adresse des Servers",
+            "help": "Hilfe_Adresse",
+            "sm": 12,
+            "md": 8,
+            "newLine": true,
+            "validator": "/^https?:\\/\\/[^\\s\\/]+\\/?$/.test((data.adresse || '').trim())",
+            "validatorErrorText": "Fehler_Adresse"
+        },
+        "schluessel": {
+            "type": "password",
+            "label": "Schlüssel der Anbindung",
+            "help": "Hilfe_Schluessel",
+            "sm": 12,
+            "md": 8,
+            "newLine": true
+        },
+        "ortAnwesend": {
+            "type": "text",
+            "label": "Ort für „anwesend“",
+            "help": "Hilfe_Ort",
+            "sm": 12,
+            "md": 8,
+            "newLine": true
+        }
+    }
+}
