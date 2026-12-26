@@ -76,6 +76,7 @@ const SSE = { 'Content-Type': 'text/event-stream' };
 test('Verbinden, Abschied mit Wartezeit, neu verbinden', async t => {
     const u = await umgebung(t, (req, res, n) => {
         assert.equal(req.headers.authorization, 'Bearer geheim');
+        assert.equal(req.headers['accept-encoding'], 'identity');
         assert.equal(req.url, '/v1/integration/events');
         res.writeHead(200, SSE);
         res.write(`event: hello\ndata: {"n":${n}}\n\n`);
